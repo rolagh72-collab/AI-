@@ -1,0 +1,2 @@
+# AI-
+studying AI 
